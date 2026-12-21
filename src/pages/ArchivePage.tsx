@@ -200,7 +200,7 @@ export const ArchivePage: React.FC = () => {
 
                 {/* Description */}
                 <p className="text-xs sm:text-sm text-[var(--text-secondary)] font-serif leading-relaxed text-justify pt-1">
-                  Priority Editorial Tracks for Vol-I ; Issue-I ; October-December/2026 (Inaugural Issue).
+                  Priority Editorial Tracks for Vol-I ; Issue-I ; Fortnightly (Inaugural Issue).
                 </p>
 
                 {/* Issue Actions */}
@@ -250,8 +250,8 @@ export const ArchivePage: React.FC = () => {
                   type="button"
                   onClick={() => setSelectedTrack(track)}
                   className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer shrink-0 ${selectedTrack === track
-                      ? 'bg-[var(--accent-gold)] text-slate-950 font-bold'
-                      : 'border border-[var(--border-subtle)] hover:bg-[var(--bg-card-hover)] text-[var(--text-secondary)]'
+                    ? 'bg-[var(--accent-gold)] text-slate-950 font-bold'
+                    : 'border border-[var(--border-subtle)] hover:bg-[var(--bg-card-hover)] text-[var(--text-secondary)]'
                     }`}
                 >
                   {track}
