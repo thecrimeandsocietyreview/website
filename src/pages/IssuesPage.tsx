@@ -378,7 +378,7 @@ export const IssuesPage: React.FC = () => {
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-300 font-serif leading-relaxed pt-1">
-                Priority Editorial Tracks for Vol-I ; Issue-I ; Fortnightly (Inaugural Issue).
+                Priority Editorial Tracks for Vol-I ; Issue-I ; October-December/2026 (Inaugural Issue).
               </p>
 
               <div className="pt-2">
@@ -641,7 +641,7 @@ export const IssuesPage: React.FC = () => {
                   <span>Inaugural Editorial Overview &amp; Call for Papers</span>
                 </h4>
                 <p className="text-xs text-[var(--text-secondary)] font-serif leading-relaxed text-justify">
-                  Priority Editorial Tracks for Vol-I ; Issue-I ; Fortnightly (Inaugural Issue).
+                  Priority Editorial Tracks for Vol-I ; Issue-I ; October-December/2026 (Inaugural Issue).
                 </p>
               </div>
 
